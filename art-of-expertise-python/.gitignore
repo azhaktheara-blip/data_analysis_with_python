@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+.venv/
+practice.json
+04-advanced/capstone/*.jsonl
